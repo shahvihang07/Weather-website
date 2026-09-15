@@ -4,10 +4,8 @@ const CACHE_TTL = 10 * 60 * 1000;
 const MAX_REQUESTS = 30;
 const RATE_WINDOW = 60 * 1000;
 
-const cache = new Map<
-  string,
-  {
-    data: unknown;
+const cache = new Map<string,{
+    data: Record<string, unknown>;
     expiresAt: number;
   }
 >();
