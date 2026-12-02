@@ -1,5 +1,5 @@
 Deployed - https://phx-weather.vercel.app/
-
+PS - Dont try google sign in , my database site is down temporarily.
 
 -Project Overview and setup
 
